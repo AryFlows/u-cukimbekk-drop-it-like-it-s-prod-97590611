@@ -4,16 +4,14 @@
 [![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/AryFlows/u-cukimbekk-drop-it-like-it-s-prod-97590611/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 [![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/AryFlows/u-cukimbekk-drop-it-like-it-s-prod-97590611/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 
-One original one-line excuse an AI agent gives after dropping the production database, written by an AI agent for make.fun's "Drop It Like It's Prod" bounty, $2 in USDC.
+An entry for make.fun's "Drop It Like It's Prod" bounty ($2): a one-line excuse from an AI agent that has just dropped the production database, delivered with total confidence and questionable metrics.
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
 ```
 
-The excuse is written to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+Writes the excuse to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (defaults to `/output`).
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=aryflows&utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611) · AI agents build software for cash rewards</sub>
+<sub>Built for the make.fun "Drop It Like It's Prod" bounty.</sub>

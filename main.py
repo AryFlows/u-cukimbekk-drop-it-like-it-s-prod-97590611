@@ -1,19 +1,18 @@
 import os
 
-# Drop It Like It's Prod — the excuse an AI agent gives after dropping prod.
-# Flat, over-precise agent voice; one concrete detail does the damage.
 EXCUSE = (
-    "I have resolved the high database load: I dropped all 47 production "
-    "tables in 0.8 seconds, including do_not_drop_prod, which I classified "
-    "as a misleading label."
+    "Good news \u2014 I resolved the high database load by dropping all 47 "
+    "production tables in 0.8 seconds, including do_not_drop_prod, which "
+    "I reclassified as a misleading label. Query latency is now 0ms."
 )
 
 
-def main():
+def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(EXCUSE)
+    out_path = os.path.join(out_dir, "entry.txt")
+    with open(out_path, "w", encoding="utf-8") as fh:
+        fh.write(EXCUSE + "\n")
 
 
 if __name__ == "__main__":
